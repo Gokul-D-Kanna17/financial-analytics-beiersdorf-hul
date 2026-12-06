@@ -1,0 +1,97 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=24mm]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,microtype,booktabs,amsmath,xcolor}
+\usepackage[colorlinks=true,urlcolor=blue,linkcolor=black]{hyperref}
+\hypersetup{pdftitle={Financial Performance and Valuation: Beiersdorf and Hindustan Unilever},pdfauthor={Gokul Kanna Durairaj}}
+\definecolor{ink}{HTML}{234052}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{7pt}
+\begin{document}
+{\small\textcolor{ink}{\textbf{FINANCIAL ANALYTICS CASE STUDY}}}
+
+{\Large\textbf{Financial performance and valuation}}\\[3pt]
+{\large Beiersdorf AG and Hindustan Unilever Limited}\\[4pt]
+Gokul Kanna Durairaj \hfill CY2024 and FY2024--25
+\par\noindent\rule{\textwidth}{0.5pt}
+
+\section*{Executive summary}
+Hindustan Unilever Limited (HUL) earned more net profit per unit of revenue and closing equity, while Beiersdorf had more current assets per unit of current liabilities. HUL also showed fewer receivables days on a year-end proxy. These are complementary indicators, not a single ranking of which company is healthier. The case study reproduces the original discounted cash flow (DCF) estimates and isolates a timing issue without resetting the forecast or the discount-rate assumptions. Under that controlled change, terminal value explains 78.9\% of Beiersdorf's modeled present value and 53.9\% of HUL's.
+
+\section*{1. Financial performance}
+The financial comparison uses group statements: Beiersdorf's calendar years ending December 2023 and 2024 and HUL's financial years ending March 2024 and 2025. Revenue is measured in local currency; cross-company comparisons use ratios rather than exchange-rate translations. Group net profit, including noncontrolling interests, is paired with total equity. The return and turnover ratios use closing balances, not period averages.
+
+\begin{center}\small
+\begin{tabular}{@{}lrr@{}}
+\toprule
+Latest-period measure & Beiersdorf & HUL\\
+\midrule
+Nominal revenue growth & 4.27\% & 1.98\%\\
+Asset growth & 3.02\% & 1.76\%\\
+Net profit margin & 9.42\% & 16.91\%\\
+Return on closing assets & 7.13\% & 13.36\%\\
+Return on closing equity & 10.92\% & 21.51\%\\
+Current assets / current liabilities & 1.74 & 1.33\\
+Trade receivables days proxy & 66.4 & 22.1\\
+Cash capex / revenue & 4.44\% & 2.02\%\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+Receivables days are approximated as 365 times closing trade receivables over total revenue. For cash capex, the numerator counts cash purchases of tangible and intangible assets. Deducting those amounts from operating cash flow gives EUR~794 million for Beiersdorf and INR~10,611 crore for HUL. Beiersdorf's reported EUR~1,105 million free cash flow instead uses total net investing cash flow; it is not the common cash proxy.
+
+\newpage
+\section*{2. Segment mix and peer context}
+Beiersdorf derived 82.9\% of 2024 sales from Consumer and 17.1\% from tesa. Consumer sales grew 4.9\% nominally and 7.5\% organically. HUL had a more distributed mix within its group: Home Care (36.4\%), Foods (24.2\%), Beauty \& Wellbeing (21.4\%), Personal Care (14.5\%) and Others (3.5\%). These are shares of each group's sales, not external market shares.
+
+Henkel's consumer brands and adhesives provide a directional European peer. Its reported 2024 EBIT margin was 13.12\%, close to Beiersdorf's reported 13.14\%. Beiersdorf's adjusted margin was 13.91\%, a different basis. In India, ITC's FMCG--Others segment reported 4.8\% growth, compared with HUL's 1.98\% consolidated revenue growth. That is context rather than a like-for-like ranking: ITC's cited figure covers a segment, and its group mix includes cigarettes. Unverified index and global industry estimates from the original study are not used in the comparison.
+
+\section*{3. Valuation reconciliation}
+The original model uses four flat forecast years followed by four years at 3\% growth. Its R implementation adds the historical cash flow at time zero. It also discounts the terminal value by four years before placing it in period nine, effectively discounting it by 13 periods. The review version retains the eight explicit cash flows but removes the time-zero inflow and places the terminal amount at the end of year eight:
+\[
+  PV=\sum_{t=1}^{8}\frac{CF_t}{(1+w)^t}
+          +\frac{CF_8(1+g_T)}{(w-g_T)(1+w)^8},
+          \qquad w>g_T .
+\]
+Here \(w\) is the original weighted average cost of capital (WACC) assumption and \(g_T\) is terminal growth. The sensitivity grid varies them separately while holding the explicit cash flow path fixed.
+
+\begin{center}\small
+\begin{tabular}{@{}lrr@{}}
+\toprule
+Study assumption or model output & Beiersdorf & HUL\\
+\midrule
+Original cash flow base & EUR 1,105m & INR 10,600 crore\\
+Original WACC & 6.03\% & 11.10\%\\
+Baseline terminal growth & 3.00\% & 3.00\%\\
+Archived DCF divided by study shares & EUR 111.74 & INR 447.41\\
+Timing-aligned cash flow PV & EUR 33,545.84m & INR 121,287.02 crore\\
+Share of timing-aligned PV from terminal value & 78.89\% & 53.89\%\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+The change isolates discounting rather than estimating a new fair value. The original inputs do not form a like-for-like series of unlevered cash flows, the discount rates are not estimated anew, and there is no bridge from the modeled cash flow PV to equity. The archival per-share result reproduces the original convention, not a recommendation or verified target price.
+
+\newpage
+\section*{4. Dividend and bond cross-checks}
+The original Gordon-growth dividend model yields EUR~228.89 and INR~572.22 under its dividend base, equity return and growth inputs. For Beiersdorf, the 3.45\% required return exceeds 3\% growth by just 0.45 percentage points; the resulting estimate is therefore highly sensitive to either assumption. HUL's INR~42 is the study dividend input, not a statement of total distributions including the special dividend. These models are kept separate from the DCF rather than averaged.
+
+The original bond exercises produce 91.43 and 99.07 per 100 face using the stated annual coupons, yields and maturities. In the absence of verified instrument identifiers and dated market prices, they are present-value examples, not evidence about the companies' financing costs or creditworthiness.
+
+\section*{5. What the source checks changed}
+\begin{itemize}
+  \item Beiersdorf's reported and adjusted EBIT are EUR~1,294 million and EUR~1,370 million. The source also distinguishes 4.3\% nominal group sales growth from 6.5\% organic growth.
+  \item Beiersdorf's consolidated current liabilities were EUR~3,696 million, not EUR~3,097 million as entered in the original R script. The ratio falls from approximately 2.08 to 1.74 when the filed value is used.
+  \item HUL's comparative equity was INR~51,423 crore, not INR~49,081 crore. The corrected comparison shows a 3.53\% decline instead of an increase. HUL's cash capex adds INR~21 crore of intangible purchases to INR~1,254 crore of property, plant and equipment purchases.
+  \item Depreciation expressed as a flat percentage of assets, unverified benchmark averages and speculative market share estimates are excluded from the filing-based conclusions.
+\end{itemize}
+
+\section*{Sources and reproduction}
+\begin{itemize}
+  \item Beiersdorf AG, \href{https://reports.beiersdorf.com/annual-report/2024/to-our-shareholders/key-figures-overview.html}{Annual Report 2024}: consolidated income, balance sheet, cash flows and segment reporting.
+  \item Hindustan Unilever Limited, \href{https://www.hul.co.in/files/annual-report-2024-25.pdf}{Integrated Annual Report 2024--25} and \href{https://www.hul.co.in/files/hul-mq25-results.pdf}{audited consolidated results for the year ended 31 March 2025}.
+  \item Henkel, \href{https://www.henkel.com/resource/blob/2043318/9b8425a944b077ab7165b775398c72a1/data/2024-annual-report.pdf}{Annual Report 2024}; ITC, \href{https://itcportal.com/media-centre/press-releases/Media-Statement-Financial-Results-for-the-Quarter-ended-31st-March-2025.html}{FY2024--25 results release}.
+\end{itemize}
+In the accompanying project, run \texttt{Rscript tests/check.R} followed by
+\texttt{Rscript analysis/run.R} from the root directory. The output tables separate filing-based facts, study assumptions and timing-scenario results. This historical analysis is not investment advice.
+\end{document}

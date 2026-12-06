@@ -1,0 +1,5 @@
+company,period_end,currency_unit,revenue,assets,equity,profit,current_assets,current_liabilities,receivables,operating_cash_flow,ppe_and_intangible_capex,reported_ebit,adjusted_ebit,issuer_fcf
+Beiersdorf AG,2023-12-31,EUR million,9447,12629,8339,749,5976,3504,1598,941,517,1105,1268,600
+Beiersdorf AG,2024-12-31,EUR million,9850,13011,8495,928,6441,3696,1792,1231,437,1294,1370,1105
+Hindustan Unilever Limited,2024-03-31,INR crore,61896,78499,51423,10282,21324,12879,2997,15469,1477,,,
+Hindustan Unilever Limited,2025-03-31,INR crore,63121,79880,49609,10671,22051,16537,3819,11886,1275,,,
