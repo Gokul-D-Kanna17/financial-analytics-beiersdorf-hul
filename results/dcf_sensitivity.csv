@@ -1,0 +1,71 @@
+"wacc","terminal_growth","company","pv_in_filing_units"
+0.0403,0.01,"Beiersdorf AG",37911.4417767833
+0.0503,0.01,"Beiersdorf AG",28424.0643947486
+0.0603,0.01,"Beiersdorf AG",22713.3221935157
+0.0703,0.01,"Beiersdorf AG",18900.0240976505
+0.0803,0.01,"Beiersdorf AG",16174.2391105388
+0.0403,0.015,"Beiersdorf AG",44063.3215877914
+0.0503,0.015,"Beiersdorf AG",31524.3940273461
+0.0603,0.015,"Beiersdorf AG",24524.7192774383
+0.0703,0.015,"Beiersdorf AG",20059.0684623258
+0.0803,0.015,"Beiersdorf AG",16963.1029377381
+0.0403,0.02,"Beiersdorf AG",53245.6840643207
+0.0503,0.02,"Beiersdorf AG",35647.9347598107
+0.0603,0.02,"Beiersdorf AG",26785.5945459571
+0.0703,0.02,"Beiersdorf AG",21448.5391420458
+0.0803,0.02,"Beiersdorf AG",17882.7899535277
+0.0403,0.025,"Beiersdorf AG",68429.5906431568
+0.0503,0.025,"Beiersdorf AG",41401.3334892969
+0.0603,0.025,"Beiersdorf AG",29686.9443947929
+0.0703,0.025,"Beiersdorf AG",23144.7362411301
+0.0803,0.025,"Beiersdorf AG",18968.7856521002
+0.0403,0.03,"Beiersdorf AG",98355.1540946492
+0.0503,0.03,"Beiersdorf AG",49988.9187850325
+0.0603,0.03,"Beiersdorf AG",33545.835447865
+0.0703,0.03,"Beiersdorf AG",25261.8259206324
+0.0803,0.03,"Beiersdorf AG",20270.6850680827
+0.0403,0.035,"Beiersdorf AG",184744.044813109
+0.0503,0.035,"Beiersdorf AG",64189.304927654
+0.0603,0.035,"Beiersdorf AG",38929.9798815979
+0.0703,0.035,"Beiersdorf AG",27978.6577189737
+0.0803,0.035,"Beiersdorf AG",21859.9794986309
+0.0403,0.04,"Beiersdorf AG",3150762.62614686
+0.0503,0.04,"Beiersdorf AG",92176.473733015
+0.0603,0.04,"Beiersdorf AG",46966.4122137214
+0.0703,0.04,"Beiersdorf AG",31592.1336751836
+0.0803,0.04,"Beiersdorf AG",23843.6397928387
+0.091,0.01,"Hindustan Unilever Limited",134350.018637669
+0.101,0.01,"Hindustan Unilever Limited",119346.042199558
+0.111,0.01,"Hindustan Unilever Limited",107327.191588982
+0.121,0.01,"Hindustan Unilever Limited",97485.7674278777
+0.131,0.01,"Hindustan Unilever Limited",89281.1443354286
+0.091,0.015,"Hindustan Unilever Limited",139616.892326431
+0.101,0.015,"Hindustan Unilever Limited",123232.676615934
+0.111,0.015,"Hindustan Unilever Limited",110271.842042602
+0.121,0.015,"Hindustan Unilever Limited",99764.8320320219
+0.131,0.015,"Hindustan Unilever Limited",91076.4697318588
+0.091,0.02,"Hindustan Unilever Limited",145625.579210794
+0.101,0.02,"Hindustan Unilever Limited",127599.142441739
+0.111,0.02,"Hindustan Unilever Limited",113540.080458158
+0.121,0.02,"Hindustan Unilever Limited",102269.546596972
+0.131,0.02,"Hindustan Unilever Limited",93033.5361549945
+0.091,0.025,"Hindustan Unilever Limited",152544.673198848
+0.101,0.025,"Hindustan Unilever Limited",132540.143244623
+0.111,0.025,"Hindustan Unilever Limited",117188.346596454
+0.121,0.025,"Hindustan Unilever Limited",105035.168929105
+0.131,0.025,"Hindustan Unilever Limited",95175.2314859731
+0.091,0.03,"Hindustan Unilever Limited",160598.044889862
+0.101,0.03,"Hindustan Unilever Limited",138177.059653547
+0.111,0.03,"Hindustan Unilever Limited",121287.015961699
+0.121,0.03,"Hindustan Unilever Limited",108104.705803231
+0.131,0.03,"Hindustan Unilever Limited",97528.9758596229
+0.091,0.035,"Hindustan Unilever Limited",170089.518668557
+0.101,0.035,"Hindustan Unilever Limited",144668.054306248
+0.111,0.035,"Hindustan Unilever Limited",125924.983927635
+0.121,0.035,"Hindustan Unilever Limited",111531.165569697
+0.131,0.035,"Hindustan Unilever Limited",100127.901938861
+0.091,0.04,"Hindustan Unilever Limited",181442.065737192
+0.101,0.04,"Hindustan Unilever Limited",152223.146442997
+0.111,0.04,"Hindustan Unilever Limited",131216.18681835
+0.121,0.04,"Hindustan Unilever Limited",115380.645060417
+0.131,0.04,"Hindustan Unilever Limited",103012.424290543
